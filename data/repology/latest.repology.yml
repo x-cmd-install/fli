@@ -15,10 +15,22 @@
   binname: fli
   visiblename: net-mgmt/fli
   version: 0.1.0
-  origversion: 0.1.0_20
+  origversion: 0.1.0_21
   status: outdated
   summary: Analyze AWS VPC Flow Logs with ease
   maintainers:
     - olgeni@freebsd.org
   categories:
     - net-mgmt
+- repo: vaur
+  srcname: fli
+  binname: fli
+  visiblename: fli
+  version: 0.1.4
+  origversion: 0.1.4-1
+  status: newest
+  summary: CLI tool to list directory content
+  maintainers:
+    - dominiquini@aur
+  licenses:
+    - MIT
